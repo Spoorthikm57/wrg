@@ -82,13 +82,7 @@ class staffDetails {
         System.out.print("Salary: ");
         double tSalary = sc.nextDouble();
         sc.nextLine();
-        System.out.print("Domain: ");
-        String domain = sc.nextLine();
-        System.out.print("Publication: ");
-        String publication = sc.nextLine();
-        Teaching teachingStaff = new Teaching(tId, tName, tPhone, tSalary, domain, publication);
-
-       
+        S
         System.out.println("\nEnter Technical Staff details:");
         System.out.print("Staff ID: ");
         int techId = sc.nextInt();
